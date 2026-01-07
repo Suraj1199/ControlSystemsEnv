@@ -3,6 +3,9 @@
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+<video src="https://raw.githubusercontent.com/Suraj1199/ControlSystemsEnv/main/car-simulation.mp4" controls width="640" height="480">
+  Your browser does not support the video tag.
+</video>
 
 ## Project Overview
 
